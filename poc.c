@@ -31,3 +31,4 @@ BOOL APIENTRY DllMain(HMODULE hModule, DWORD ul_reason_for_call, LPVOID lpReserv
 }
 
 #Build: x86_64-w64-mingw32-gcc synccore.c --shared -o synccore.dll
+#Build: x86_64-w64-mingw32-gcc synccore.c  -o synccore.exe -mwindows
